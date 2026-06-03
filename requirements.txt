@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+numpy
+opencv-python
+ultralytics
+supervision
+streamlit
+plotly
+requests
+pydantic

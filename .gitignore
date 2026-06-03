@@ -1,0 +1,23 @@
+# Dataset Files
+CCTV Footage/
+*.mp4
+
+Brigade Road - Store layoutc5f5d56.xlsx
+Brigade_Bangalore_10_April_26 (1)bc6219c.csv
+
+events.jsonl
+purchase_events.jsonl
+store.db
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
