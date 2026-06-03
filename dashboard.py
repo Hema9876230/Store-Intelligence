@@ -3,6 +3,7 @@ import requests
 import pandas as pd
 import plotly.express as px
 
+st.write("Dashboard Started Successfully")
 # -----------------------------------
 # PAGE CONFIG
 # -----------------------------------
