@@ -310,5 +310,5 @@ if len(events_list) > 0:
 # -----------------------------------
 
 st.caption(
-    "Purplle Tech Challenge 2026 | Developed by Hema Rani"
+    "Minor Project  | Developed by Hema Rani"
 )

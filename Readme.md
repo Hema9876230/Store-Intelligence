@@ -5,8 +5,7 @@
 Store Intelligence System is an end-to-end retail analytics platform that transforms CCTV footage and sales transactions into actionable business insights.
 
 The platform uses Computer Vision, Event Processing, Data Analytics, and Interactive Dashboards to help retailers understand customer behavior, store performance, operational bottlenecks, and revenue trends.
-
-Developed as a submission for the **Purplle Tech Challenge 2026**.
+ 
 
 ---
 
@@ -211,6 +210,9 @@ Default URL:
 ```text
 http://localhost:8501
 ```
+Launch Backend :
+
+uvicorn app.main:app --reload
 
 ---
 
@@ -492,4 +494,3 @@ Recommended:
 
 B.Tech AIML
 
-Purplle Tech Challenge 2026 Submission
